@@ -1,0 +1,3 @@
+# Minimal deps; add langchain/openai/etc. when you wire LLMs
+requests>=2.31.0
+PyYAML>=6.0.1

@@ -1,0 +1,17 @@
+{
+  "name": "next-runner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:browsers": "playwright install --with-deps",
+    "shot": "node run-and-screenshot.js"
+  },
+  "dependencies": {
+    "playwright": "^1.46.0",
+    "wait-on": "^7.2.0",
+    "tree-kill": "^1.2.2",
+    "cross-spawn": "^7.0.3",
+    "minimist": "^1.2.8"
+  }
+}

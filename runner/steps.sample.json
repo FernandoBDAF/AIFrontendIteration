@@ -1,0 +1,30 @@
+[
+  {
+    "action": "goto",
+    "url": "http://localhost:3000",
+    "waitUntil": "networkidle"
+  },
+  {
+    "action": "click",
+    "by": "role",
+    "target": "button",
+    "options": {
+      "name": "Open menu"
+    }
+  },
+  {
+    "action": "click",
+    "by": "text",
+    "target": "Settings"
+  },
+  {
+    "action": "assertVisible",
+    "by": "text",
+    "target": "Settings"
+  },
+  {
+    "action": "screenshot",
+    "path": "screens/settings.png",
+    "fullPage": true
+  }
+]
